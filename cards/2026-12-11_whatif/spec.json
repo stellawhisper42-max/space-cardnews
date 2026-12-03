@@ -1,0 +1,9 @@
+{"series":"만약에","seed":41,"format":"reel","slides":[
+{"role":"cover","kicker":"상상 실험","title1":"만약 지구에","title2":"고리가 생긴다면?","accent_word":"고리가 생긴다면?","layout":"center","visual":"ringed"},
+{"role":"body","tag":"01","label":"고리란?","title":"부서진 천체 조각의 띠","accent_word":"조각의 띠","desc":"행성에 너무 가까이 오면 부서져 고리가 돼요","visual":"ringed"},
+{"role":"body","tag":"02","label":"첫날 밤","title":"뜨지도 지지도 않는다","accent_word":"뜨지도 지지도","desc":"고리는 밤낮으로 하늘에 걸려 있어요","visual":"earth"},
+{"role":"body","tag":"03","label":"적도에선","title":"하늘을 가르는 가는 선","accent_word":"가는 선","desc":"에콰도르 키토에선 세로로 선 하나처럼 보여요","visual":"stars"},
+{"role":"body","tag":"04","label":"한국에선","title":"하늘에 걸린 거대한 아치","accent_word":"거대한 아치","desc":"중위도에선 커다란 아치 모양이래요","visual":"ringed"},
+{"role":"body","tag":"05","label":"1년 뒤","title":"겨울이 더 추워질 수도","accent_word":"더 추워질 수도","desc":"과학자들의 추정: 고리 그림자가 계절마다 한쪽 반구를 가려요","visual":"sun"},
+{"role":"body","tag":"06","label":"그런데 사실은","title":"하얀 얼음 고리가 아니다","accent_word":"얼음 고리가 아니다","desc":"얼음은 햇빛에 날아가고 바위 고리가 될 거래요","visual":"moon"},
+{"role":"end","question":"어디서 고리를 보고 싶어?","accent_word":"고리","summary":"우주정거장은 고리 아래를 돌게 돼요","cta":"우주 좋아하는 친구 태그하기 🔭"}]}

@@ -1,0 +1,9 @@
+{"series":"미스터리","seed":39,"format":"reel","slides":[
+{"role":"cover","kicker":"사건 파일 No.03","title1":"이미 찍혀 있었는데,","title2":"아무도 못 봤다","accent_word":"아무도 못 봤다","layout":"left","visual":"planet"},
+{"role":"body","tag":"01","label":"사건 개요","title":"네이처에 실린 새 기법","accent_word":"새 기법","desc":"끝까지 보면 숨은 행성을 찾은 방법을 알게 돼요","visual":"stars","stamp":false},
+{"role":"body","tag":"02","label":"수상한 점","title":"별빛이 행성을 가린다","accent_word":"별빛","desc":"별이 너무 밝아 바로 옆 행성이 묻혀요","visual":"sun","stamp":false},
+{"role":"body","tag":"03","label":"걸림돌","title":"망원경의 아주 작은 흔들림","accent_word":"흔들림","desc":"미세한 흔들림과 결함이 별빛 지우기를 방해해요","visual":"signal","stamp":false},
+{"role":"body","tag":"04","label":"해법","title":"별빛을 계산해서 지운다","accent_word":"지운다","desc":"FLIP: 웹 망원경의 '디지털 쌍둥이'로 별빛을 계산해요","visual":"galaxy","stamp":false},
+{"role":"body","tag":"05","label":"검증","big":"2~15배","title":"기존보다 더 민감하게","desc":"이미 알려진 행성들로 시험해 확인했어요","visual":"stars","stamp":false},
+{"role":"body","tag":"06","label":"그런데 사실은","title":"같은 사진에 행성이 있었다","accent_word":"행성이 있었다","desc":"기존 분석에선 안 보이던 행성 51 Eri b가 뚜렷이 드러났어요","visual":"planet","stamp_text":"사건 해결"},
+{"role":"end","question":"사진첩 속 못 본 무언가, 또 있을까?","accent_word":"못 본 무언가","summary":"연구팀은 웹 사진 기록에서 행성을 더 찾길 기대해요","cta":"다음 사건 파일 보려면 저장 📌"}]}

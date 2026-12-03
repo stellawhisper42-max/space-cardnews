@@ -4,7 +4,9 @@
 - 1080×1920(9:16), 30fps, H.264 + 무음 AAC(업로드 호환용)
 - 카드(4:5)는 90%로 줄여 위쪽에 배치 → 아래 릴스 UI(캡션·버튼)에 서명·크레딧이 가리지 않음
 - 배경은 같은 카드를 흐리고 어둡게 채움, 장 사이 0.4초 페이드
-- 표지(01)는 0.5초 더 길게. 릴스 표지 이미지는 cover.jpg(1080×1920)로 함께 저장
+- 표지(01)는 2.5초 + 천천히 확대(1.00→1.06) — 첫 3초에 움직임을 줘 넘김(skip) 줄이기
+  (2026-12-03: 11/30 릴스 넘김률 88.8%·평균 시청 2.7초 → 정지 화면 3.5초 표지를 단축·모션 추가)
+- 릴스 표지 이미지는 cover.jpg(1080×1920)로 함께 저장
 """
 import subprocess, sys, tempfile
 from pathlib import Path
@@ -14,6 +16,9 @@ W, H = 1080, 1920
 SCALE = 0.9
 TOP = 250          # 위 여백(상단 UI 피함)
 FADE = 0.4
+COVER = 2.5       # 표지 노출 초
+ZOOM = 0.06       # 표지 확대 비율
+FPS = 30
 
 
 def frame(card_path, out_path):
@@ -38,17 +43,22 @@ def main(folder, per=3.0):
         frame(c, f)
         frames.append(f)
     frame(cards[0], d / "cover.jpg")
-    durs = [per + 0.5] + [per] * (len(frames) - 1)
+    durs = [COVER] + [per] * (len(frames) - 1)
     args = []
     for f, t in zip(frames, durs):
-        args += ["-loop", "1", "-t", f"{t + FADE:.2f}", "-i", str(f)]
+        args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{t + FADE:.2f}", "-i", str(f)]
     n = len(frames)
     args += ["-f", "lavfi", "-t", f"{sum(durs) + FADE:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
-    chain, prev, off = [], "[0:v]", 0.0
+    nz = int((COVER + FADE) * FPS)
+    chain = [f"[0:v]scale={W*2}:{H*2},zoompan=z='1+{ZOOM}*on/{nz}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+             f":d=1:s={W}x{H}:fps={FPS},setsar=1[z0]"]
+    for i in range(1, n):
+        chain.append(f"[{i}:v]fps={FPS},setsar=1[s{i}]")
+    prev, off = "[z0]", 0.0
     for i in range(1, n):
         off += durs[i - 1]
         out = f"[v{i}]"
-        chain.append(f"{prev}[{i}:v]xfade=transition=fade:duration={FADE}:offset={off:.2f}{out}")
+        chain.append(f"{prev}[s{i}]xfade=transition=fade:duration={FADE}:offset={off:.2f}{out}")
         prev = out
     chain.append(f"{prev}format=yuv420p,fps=30[vout]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", *args, "-filter_complex", ";".join(chain),
