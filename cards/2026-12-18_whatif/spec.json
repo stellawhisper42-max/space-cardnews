@@ -1,0 +1,79 @@
+{
+ "series": "만약에",
+ "seed": 53,
+ "format": "reel",
+ "slides": [
+  {
+   "role": "cover",
+   "kicker": "만약 달이 절반 거리로 온다면?",
+   "title1": "달만 가까워졌는데,",
+   "title2": "섬이 사라졌다",
+   "accent_word": "섬이 사라졌다",
+   "layout": "bottom",
+   "visual": "moon"
+  },
+  {
+   "role": "body",
+   "tag": "01",
+   "label": "바다",
+   "title": "밀물이 훨씬 높아진다",
+   "accent_word": "높아진다",
+   "desc": "거리가 절반이면 밀물·썰물을 만드는 힘이 8배예요",
+   "big": "8배",
+   "visual": "earth"
+  },
+  {
+   "role": "body",
+   "tag": "02",
+   "label": "섬",
+   "title": "하루 대부분 물에 잠긴다",
+   "accent_word": "물에 잠긴다",
+   "desc": "일부 섬은 잠기고 해안 도시는 살기 힘들어질 거래요",
+   "visual": "ocean"
+  },
+  {
+   "role": "body",
+   "tag": "03",
+   "label": "밤하늘",
+   "title": "달이 두 배 크게 보인다",
+   "accent_word": "두 배",
+   "desc": "밤이 더 밝아져 동물들도 적응해야 해요",
+   "visual": "moon"
+  },
+  {
+   "role": "body",
+   "tag": "04",
+   "label": "낮하늘",
+   "title": "일식이 더 자주 온다",
+   "accent_word": "더 자주",
+   "desc": "큰 달이 하늘을 더 넓게 가리기 때문이에요",
+   "visual": "sun"
+  },
+  {
+   "role": "body",
+   "tag": "05",
+   "label": "땅속",
+   "title": "땅도 흔들릴 수 있다",
+   "accent_word": "흔들릴 수 있다",
+   "desc": "과학자들의 추정: 갑자기 오면 지진·화산이 늘 수 있어요",
+   "visual": "earth"
+  },
+  {
+   "role": "body",
+   "tag": "06",
+   "label": "그런데 진짜로",
+   "title": "12월 24일, 슈퍼문이 뜬다",
+   "accent_word": "슈퍼문",
+   "desc": "2018년 이후 가장 가까운 보름달, 평균보다 약 8% 크대요",
+   "big": "약 35만 7천 km",
+   "visual": "moon"
+  },
+  {
+   "role": "end",
+   "question": "두 배 커진 달 아래, 뭘 하고 싶어?",
+   "accent_word": "두 배 커진 달",
+   "summary": "진짜 슈퍼문은 12월 24일 밤에 만나요",
+   "cta": "같이 달 볼 친구에게 보내기 🌕"
+  }
+ ]
+}

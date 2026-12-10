@@ -170,7 +170,7 @@ def body(s, spec, i):
     if series == "미스터리":
         tagbox = f'<div style="font-size:30px;font-weight:800;padding:10px 22px;background:{a};color:#111;border-radius:6px">FILE No.{tag}</div>'
         if s.get("stamp", True):
-            extra = f'<div style="position:absolute;right:120px;top:600px;transform:rotate(-14deg);border:7px solid #ff4b4b;color:#ff4b4b;font-size:56px;font-weight:900;padding:6px 26px;border-radius:10px;opacity:.9">{esc(s.get("stamp_text","미해결"))}</div>'
+            extra = f'<div style="position:absolute;right:120px;top:600px;transform:rotate(-14deg);border:7px solid #ff4b4b;color:#ff4b4b;background:rgba(11,20,48,.82);font-size:56px;font-weight:900;padding:6px 26px;border-radius:10px;opacity:.9">{esc(s.get("stamp_text","미해결"))}</div>'
     else:
         tagbox = f'<div style="font-size:34px;font-weight:900;width:84px;height:84px;border-radius:50%;background:{a};color:#111;display:flex;align-items:center;justify-content:center">{tag}</div>'
     label = s.get("label")

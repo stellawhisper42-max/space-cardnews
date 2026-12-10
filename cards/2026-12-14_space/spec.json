@@ -1,0 +1,88 @@
+{
+ "series": "우주",
+ "seed": 43,
+ "format": "reel",
+ "slides": [
+  {
+   "role": "cover",
+   "kicker": "로만 우주망원경 첫 사진 · 12월 7일 공개",
+   "title1": "먼지처럼 보이는데,",
+   "title2": "별이 3억 개다",
+   "accent_word": "별이 3억 개다",
+   "layout": "bottom",
+   "photo": "assets/img/roman_gc_cover.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)"
+  },
+  {
+   "role": "body",
+   "tag": "01",
+   "label": "확대하면",
+   "title": "점 하나하나가 별이다",
+   "accent_word": "별",
+   "desc": "우리은하 중심부를 찍은 NASA의 새 우주망원경 사진이에요",
+   "photo": "assets/img/roman_gc_stars.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)"
+  },
+  {
+   "role": "body",
+   "tag": "02",
+   "label": "어디?",
+   "title": "우리은하의 한가운데",
+   "accent_word": "한가운데",
+   "desc": "궁수자리 방향, 별이 빽빽하게 모인 곳이에요",
+   "big": "2만 6천 광년",
+   "photo": "assets/img/roman_gc_wide.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)"
+  },
+  {
+   "role": "body",
+   "tag": "03",
+   "label": "얼마나 커?",
+   "title": "사진 한 장의 폭",
+   "accent_word": "사진 한 장",
+   "desc": "화면 28개를 이어 붙여 만든 모자이크예요",
+   "big": "1,600광년",
+   "photo_size": "contain",
+   "photo": "assets/img/roman_gc_full.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)"
+  },
+  {
+   "role": "body",
+   "tag": "04",
+   "label": "여기를 보세요",
+   "title": "주황빛이 은하의 심장",
+   "accent_word": "은하의 심장",
+   "desc": "불타는 듯한 이 부분이 우리은하의 중심이에요",
+   "photo": "assets/img/roman_gc_heart.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)"
+  },
+  {
+   "role": "body",
+   "tag": "05",
+   "label": "검은 얼룩은?",
+   "title": "별이 없는 게 아니라 먼지",
+   "accent_word": "먼지",
+   "desc": "갈색·검은 띠는 별빛을 가리는 우주 먼지예요",
+   "photo": "assets/img/roman_gc_dust.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)"
+  },
+  {
+   "role": "body",
+   "tag": "06",
+   "label": "그런데 사실은",
+   "title": "본격 관측은 시작 전이다",
+   "accent_word": "시작 전",
+   "desc": "NASA는 2027년 1월 1일까지 본격 관측을 시작할 예정이래요",
+   "photo": "assets/img/roman_gc_cover.jpg",
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+   "photo_pos": "50% 40%"
+  },
+  {
+   "role": "end",
+   "question": "저 별들 중 하나에 간다면, 어디로?",
+   "accent_word": "어디로?",
+   "summary": "로만 망원경은 이제 막 눈을 떴어요",
+   "cta": "우주 좋아하는 친구에게 보내기 🔭"
+  }
+ ]
+}

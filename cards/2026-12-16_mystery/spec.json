@@ -1,0 +1,99 @@
+{
+ "series": "미스터리",
+ "seed": 47,
+ "format": "reel",
+ "slides": [
+  {
+   "role": "cover",
+   "kicker": "사건 파일 No.04",
+   "title1": "태양계 끝에 있는데,",
+   "title2": "정체를 모른다",
+   "accent_word": "정체를 모른다",
+   "layout": "left",
+   "photo": "assets/img/imap_ribbon_concept.jpg",
+   "credit": "상상도: NASA/Conceptual Image Laboratory",
+   "photo_pos": "50% 50%"
+  },
+  {
+   "role": "body",
+   "tag": "01",
+   "label": "12월 8일 공개",
+   "title": "꼬리 속 낯선 구조",
+   "accent_word": "낯선 구조",
+   "desc": "NASA 탐사선이 발견했지만 원인은 아직 몰라요",
+   "stamp_text": "미해결",
+   "photo": "assets/img/imap_ribbon_concept.jpg",
+   "credit": "상상도: NASA/Conceptual Image Laboratory",
+   "photo_pos": "100% 45%",
+   "photo_size": "190%"
+  },
+  {
+   "role": "body",
+   "tag": "02",
+   "label": "현장",
+   "title": "태양이 만든 거대한 거품",
+   "accent_word": "거대한 거품",
+   "desc": "'태양권', 해로운 방사선에서 태양계를 지켜줘요",
+   "stamp": false,
+   "photo": "assets/img/imap_ribbon_concept.jpg",
+   "credit": "상상도: NASA/Conceptual Image Laboratory"
+  },
+  {
+   "role": "body",
+   "tag": "03",
+   "label": "수사 방법",
+   "title": "전보다 훨씬 또렷한 지도",
+   "accent_word": "또렷한 지도",
+   "desc": "IMAP의 감도·해상도는 이전 탐사선의 최대 100배예요",
+   "big": "최대 100배",
+   "stamp": false,
+   "visual": "signal"
+  },
+  {
+   "role": "body",
+   "tag": "04",
+   "label": "또 다른 단서",
+   "title": "실처럼 가는 '필라멘트'",
+   "accent_word": "필라멘트",
+   "desc": "과학자들의 추정: 태양풍이 만든 소용돌이의 흔적이에요",
+   "stamp": false,
+   "photo_pos": "75% 100%",
+   "photo_size": "220%",
+   "photo": "assets/img/imap_ribbon_concept.jpg",
+   "credit": "상상도: NASA/Conceptual Image Laboratory"
+  },
+  {
+   "role": "body",
+   "tag": "05",
+   "label": "넓혀 보면",
+   "title": "알던 덩어리 4개 사이",
+   "accent_word": "4개 사이",
+   "desc": "2013년에 찾은 네 덩어리 한가운데에서 새로 보였어요",
+   "stamp": false,
+   "photo": "assets/img/imap_ribbon_concept.jpg",
+   "credit": "상상도: NASA/Conceptual Image Laboratory",
+   "photo_pos": "85% 60%",
+   "photo_size": "160%"
+  },
+  {
+   "role": "body",
+   "tag": "06",
+   "label": "그런데 사실은",
+   "title": "우리는 두 구름 사이에 있다",
+   "accent_word": "두 구름 사이",
+   "desc": "태양계는 성간 구름 2개가 만나는 곳을 지나고 있대요",
+   "stamp": false,
+   "photo_pos": "20% 30%",
+   "photo_size": "170%",
+   "photo": "assets/img/imap_ribbon_concept.jpg",
+   "credit": "상상도: NASA/Conceptual Image Laboratory"
+  },
+  {
+   "role": "end",
+   "question": "꼬리 속 구조, 정체가 뭘까?",
+   "accent_word": "정체가 뭘까?",
+   "summary": "학회에서 막 발표된 결과라 더 지켜봐야 해요",
+   "cta": "다음 사건 파일 보려면 저장 📌"
+  }
+ ]
+}
