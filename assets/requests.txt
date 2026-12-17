@@ -10,3 +10,4 @@ ngc7129_webb.jpg|https://assets.science.nasa.gov/content/dam/science/missions/we
 casa_dust_webb.jpg|https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2026/11/STScI-01M6PRXJ9A7S81CH1C9SJP1MB0.jpg/jcr:content/renditions/2000x1825.jpg
 roman_galactic_center.jpg|https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg
 imap_ribbon_concept.jpg|https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_Ribbon_Still.jpg
+carina_wr25_webb.jpg|https://cdn.esawebb.org/archives/images/large/potm2611a.jpg
