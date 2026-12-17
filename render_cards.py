@@ -18,6 +18,7 @@ spec.json 형식:
 }
 photo: (선택) 실제 사진 경로, 예 "assets/img/m87.jpg" → 표지는 전면 배경, 본문은 사진 칸에 채움. credit: 사진 출처 표기 (예 "Image: NASA/JPL-Caltech")
 photo_pos: (선택) CSS background-position, 예 "50% 30%" (기본 center) / photo_size: (선택) "cover"(기본) 또는 "180%" 같은 확대 배율
+photo_crop: (선택) [cx, cy, h] 원본에서 4:5로 잘라 쓰기 (중심 0~1, 세로 비율 0~1). 실사 표지는 질감·별밭 전체 대신 주인공 하나가 보이게 잘라 쓴다 (2026-12-17~)
 format: (선택) "reel" → render_queue 가 카드 렌더 뒤 tools/make_reel.py 로 릴스 영상(reel.mp4, 9:16)·cover.jpg 생성
 visual: moon, earth, planet, ringed, sun, blackhole, nebula, galaxy, comet, stars, signal, ocean, pyramid, question
 """
@@ -88,11 +89,23 @@ def visual_svg(kind, size, accent, seed=1):
     return f'<svg width="{size}" height="{size}" viewBox="0 0 {size} {size}"><defs><filter id="bl"><feGaussianBlur stdDeviation="{size*.06:.0f}"/></filter></defs>{body}</svg>'
 
 
-def photo_uri(path, max_side=1600):
-    """로컬 사진을 data URI로 (assets/img/... 경로, spec 파일 기준 상대경로 허용)"""
+def photo_uri(path, max_side=1600, crop=None):
+    """로컬 사진을 data URI로 (assets/img/... 경로, spec 파일 기준 상대경로 허용)
+    crop: (선택) [cx, cy, h] — 원본에서 4:5 영역을 잘라 씀. cx·cy = 중심(0~1), h = 원본 높이 대비 세로 비율(0~1).
+    큰 파노라마에서 '주인공 하나'만 표지에 크게 보이게 할 때 사용 (2026-12-17~)"""
     import base64, io
     from PIL import Image
+    Image.MAX_IMAGE_PIXELS = None
     im = Image.open(path).convert("RGB")
+    if crop:
+        cx, cy, hf = crop
+        W0, H0 = im.size
+        h = int(H0 * hf); w = int(h * 0.8)
+        if w > W0:
+            w = W0; h = int(w / 0.8)
+        x = min(max(0, int(cx * W0 - w / 2)), W0 - w)
+        y = min(max(0, int(cy * H0 - h / 2)), H0 - h)
+        im = im.crop((x, y, x + w, y + h))
     im.thumbnail((max_side, max_side))
     buf = io.BytesIO(); im.save(buf, "JPEG", quality=88)
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
@@ -145,7 +158,7 @@ def cover(s, spec, i):
         vispos = "left:90px;top:40px"
         text = f'<div style="position:absolute;left:64px;right:64px;bottom:170px">'
     if s.get("photo"):
-        vis_html = f'<div style="position:absolute;inset:0;background:url({photo_uri(s["photo"])}) {s.get("photo_pos","center")}/{s.get("photo_size","cover")} no-repeat"></div>'
+        vis_html = f'<div style="position:absolute;inset:0;background:url({photo_uri(s["photo"], crop=s.get("photo_crop"))}) {s.get("photo_pos","center")}/{s.get("photo_size","cover")} no-repeat"></div>'
     else:
         vis_html = f'<div style="position:absolute;{vispos}">{vis}</div>'
     inner = f"""
@@ -177,7 +190,7 @@ def body(s, spec, i):
     labelhtml = f'<div style="font-size:40px;font-weight:800;color:{a};margin-left:22px">{esc(label)}</div>' if label else ""
     big = s.get("big")
     bightml = f'<div style="position:absolute;left:0;right:0;top:250px;text-align:center;font-size:120px;font-weight:900;color:{a};text-shadow:0 6px 30px rgba(0,0,0,.6)">{esc(big)}</div>' if big else ""
-    photo_card = (f'<div style="width:100%;height:100%;background:url({photo_uri(s["photo"])}) {s.get("photo_pos","center")}/{s.get("photo_size","cover")} no-repeat"></div>'
+    photo_card = (f'<div style="width:100%;height:100%;background:url({photo_uri(s["photo"], crop=s.get("photo_crop"))}) {s.get("photo_pos","center")}/{s.get("photo_size","cover")} no-repeat"></div>'
                   if s.get("photo") else vis)
     inner = f"""
 <div style="position:absolute;left:64px;top:64px;display:flex;align-items:center">{tagbox}{labelhtml}</div>
