@@ -1,0 +1,121 @@
+{
+ "series": "우주",
+ "seed": 51,
+ "format": "reel",
+ "slides": [
+  {
+   "role": "cover",
+   "kicker": "웹 망원경 · 12월 3일 공개",
+   "title1": "별 하나처럼 보이는데,",
+   "title2": "사실은 셋이다",
+   "accent_word": "셋이다",
+   "layout": "left",
+   "photo": "assets/img/carina_wr25_6k.jpg",
+   "photo_crop": [
+    0.27,
+    0.36,
+    0.62
+   ],
+   "credit": "ESA/Webb, NASA & CSA, M. Reiter"
+  },
+  {
+   "role": "body",
+   "tag": "01",
+   "label": "여기를 보세요",
+   "title": "가장 밝은 파란 별, WR 25",
+   "accent_word": "WR 25",
+   "desc": "별 무리 맨 오른쪽의 크고 밝은 파란 별이에요",
+   "photo": "assets/img/carina_wr25_6k.jpg",
+   "photo_crop": [
+    0.27,
+    0.36,
+    0.3
+   ],
+   "credit": "ESA/Webb, NASA & CSA, M. Reiter"
+  },
+  {
+   "role": "body",
+   "tag": "02",
+   "label": "정체는?",
+   "big": "별 3개",
+   "title": "셋이 한 점처럼 빛난다",
+   "accent_word": "셋",
+   "desc": "O형 별 2개와 울프-레이에 별 1개의 삼중성이에요",
+   "photo": "assets/img/carina_wr25_6k.jpg",
+   "photo_crop": [
+    0.27,
+    0.36,
+    0.45
+   ],
+   "credit": "ESA/Webb, NASA & CSA, M. Reiter"
+  },
+  {
+   "role": "body",
+   "tag": "03",
+   "label": "얼마나 무거워?",
+   "big": "태양의 60배",
+   "title": "하나만 해도 이 정도",
+   "accent_word": "60배",
+   "desc": "울프-레이에 별은 태양보다 100만 배 넘게 밝아요",
+   "photo": "assets/img/carina_wr25_6k.jpg",
+   "photo_crop": [
+    0.27,
+    0.36,
+    0.62
+   ],
+   "credit": "ESA/Webb, NASA & CSA, M. Reiter"
+  },
+  {
+   "role": "body",
+   "tag": "04",
+   "label": "어디?",
+   "big": "7,500광년",
+   "title": "용골자리 성운 속",
+   "accent_word": "용골자리 성운",
+   "desc": "남쪽 하늘, 별이 태어나는 거대한 가스 구름이에요",
+   "photo": "assets/img/carina_wr25_6k.jpg",
+   "photo_crop": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "credit": "ESA/Webb, NASA & CSA, M. Reiter"
+  },
+  {
+   "role": "body",
+   "tag": "05",
+   "label": "오른쪽을 보면",
+   "title": "별빛이 깎은 가스 기둥",
+   "accent_word": "가스 기둥",
+   "desc": "강한 별빛과 별바람에 가스가 증발하고 있어요",
+   "photo": "assets/img/carina_wr25_6k.jpg",
+   "photo_crop": [
+    0.86,
+    0.45,
+    1.0
+   ],
+   "credit": "ESA/Webb, NASA & CSA, M. Reiter"
+  },
+  {
+   "role": "body",
+   "tag": "06",
+   "label": "그런데 사실은",
+   "title": "주황 점은 아기 별이다",
+   "accent_word": "아기 별",
+   "desc": "가스 덩어리 속에서 아직 태어나는 중인 원시별이에요",
+   "photo": "assets/img/carina_wr25_6k.jpg",
+   "photo_crop": [
+    0.62,
+    0.5,
+    0.55
+   ],
+   "credit": "ESA/Webb, NASA & CSA, M. Reiter"
+  },
+  {
+   "role": "end",
+   "question": "이 사진에서 가장 먼저 눈에 들어온 건?",
+   "summary": "점 하나에도 별 셋, 기둥 속엔 아기 별",
+   "cta": "우주 좋아하는 친구 태그하기 🔭"
+  }
+ ]
+}

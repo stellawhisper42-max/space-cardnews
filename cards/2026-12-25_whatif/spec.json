@@ -1,0 +1,78 @@
+{
+ "series": "만약에",
+ "seed": 53,
+ "format": "reel",
+ "slides": [
+  {
+   "role": "cover",
+   "kicker": "만약 지구 자전축이 똑바로 선다면?",
+   "title1": "축만 세웠는데,",
+   "title2": "겨울이 사라졌다",
+   "accent_word": "겨울이 사라졌다",
+   "layout": "bottom",
+   "visual": "earth"
+  },
+  {
+   "role": "body",
+   "tag": "01",
+   "label": "지금 지구는",
+   "big": "23.4°",
+   "title": "기울어진 채 돈다",
+   "accent_word": "기울어진",
+   "desc": "이 기울기 때문에 여름과 겨울이 생겨요",
+   "visual": "earth"
+  },
+  {
+   "role": "body",
+   "tag": "02",
+   "label": "세운 첫날",
+   "big": "낮 12시간",
+   "title": "어디서나 낮밤이 같다",
+   "accent_word": "같다",
+   "desc": "1년 내내 춘분·추분 같은 하루가 이어져요",
+   "visual": "sun"
+  },
+  {
+   "role": "body",
+   "tag": "03",
+   "label": "한 달 뒤",
+   "title": "12월인데 춥지 않다?",
+   "accent_word": "춥지 않다",
+   "desc": "한국은 1년 내내 봄·가을 같은 날씨일 거라는 추정",
+   "visual": "earth"
+  },
+  {
+   "role": "body",
+   "tag": "04",
+   "label": "1년 뒤",
+   "title": "적도는 늘 한여름",
+   "accent_word": "한여름",
+   "desc": "해가 늘 적도 바로 위를 지나 계속 뜨거워요",
+   "visual": "sun"
+  },
+  {
+   "role": "body",
+   "tag": "05",
+   "label": "극지방은",
+   "title": "해가 지평선에만 걸린다",
+   "accent_word": "지평선",
+   "desc": "백야도 극야도 없이 해가 늘 낮게 맴돌아요",
+   "visual": "stars"
+  },
+  {
+   "role": "body",
+   "tag": "06",
+   "label": "그런데 사실은",
+   "title": "거리 때문이 아니었다",
+   "accent_word": "거리",
+   "desc": "북반구가 겨울일 때 지구는 오히려 태양에 더 가까워요",
+   "visual": "sun"
+  },
+  {
+   "role": "end",
+   "question": "계절 없는 세상, 살아볼래?",
+   "summary": "12월 22일 05:50 동지 — 기울기가 만든 가장 긴 밤",
+   "cta": "우주 좋아하는 친구 태그하기 🔭"
+  }
+ ]
+}

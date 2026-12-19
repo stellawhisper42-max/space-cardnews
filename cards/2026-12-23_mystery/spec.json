@@ -1,0 +1,78 @@
+{
+ "series": "미스터리",
+ "seed": 52,
+ "format": "reel",
+ "slides": [
+  {
+   "role": "cover",
+   "kicker": "사건 파일 No.05",
+   "title1": "별을 안 만드는데,",
+   "title2": "재료는 남아 있다",
+   "accent_word": "재료는 남아 있다",
+   "layout": "left",
+   "visual": "galaxy"
+  },
+  {
+   "role": "body",
+   "tag": "01",
+   "label": "발견",
+   "big": "우주 나이 7억 살",
+   "title": "가장 어린 '죽은' 은하",
+   "accent_word": "죽은",
+   "desc": "우주가 지금 나이의 약 5%였을 때의 모습이에요",
+   "visual": "galaxy"
+  },
+  {
+   "role": "body",
+   "tag": "02",
+   "label": "죽었다는 뜻",
+   "title": "별 만들기를 멈췄다",
+   "accent_word": "멈췄다",
+   "desc": "빠르게 별을 잔뜩 만들다가 뚝 멈춘 은하예요",
+   "visual": "stars"
+  },
+  {
+   "role": "body",
+   "tag": "03",
+   "label": "그런데",
+   "title": "가스가 아직 많다",
+   "accent_word": "가스",
+   "desc": "ALMA 전파망원경이 큰 가스 저장고를 찾았어요",
+   "visual": "nebula"
+  },
+  {
+   "role": "body",
+   "tag": "04",
+   "label": "어디에?",
+   "big": "40배",
+   "title": "별보다 훨씬 바깥에",
+   "accent_word": "바깥",
+   "desc": "가스 대부분이 별보다 약 40배 먼 거대한 구름에 있어요",
+   "visual": "nebula"
+  },
+  {
+   "role": "body",
+   "tag": "05",
+   "label": "용의자",
+   "title": "중심의 초거대 블랙홀?",
+   "accent_word": "블랙홀",
+   "desc": "가스를 밖으로 밀어냈을 수 있다는 과학자들의 추정",
+   "visual": "blackhole"
+  },
+  {
+   "role": "body",
+   "tag": "06",
+   "label": "그런데 사실은",
+   "title": "다시 깨어날 수도 있다",
+   "accent_word": "깨어날",
+   "desc": "가스가 되돌아오면 별 만들기가 다시 시작될 수도(추정)",
+   "visual": "galaxy"
+  },
+  {
+   "role": "end",
+   "question": "범인은 블랙홀일까, 다른 무엇일까?",
+   "summary": "연료는 있는데 안 쓰는 은하 — 미해결",
+   "cta": "다음 사건 파일 보려면 저장 📌"
+  }
+ ]
+}
