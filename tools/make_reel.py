@@ -4,8 +4,9 @@
 - 1080×1920(9:16), 30fps, H.264 + 무음 AAC(업로드 호환용)
 - 카드(4:5)는 90%로 줄여 위쪽에 배치 → 아래 릴스 UI(캡션·버튼)에 서명·크레딧이 가리지 않음
 - 배경은 같은 카드를 흐리고 어둡게 채움, 장 사이 0.4초 페이드
-- 표지(01)는 2.5초 + 천천히 확대(1.00→1.06) — 첫 3초에 움직임을 줘 넘김(skip) 줄이기
+- 표지(01)는 2.5초 + 빠르게 시작해 느려지는 확대(1.00→1.15, ease-out: 0.5초 안에 약 절반)
   (2026-12-03: 11/30 릴스 넘김률 88.8%·평균 시청 2.7초 → 정지 화면 3.5초 표지를 단축·모션 추가)
+  (2026-12-24: 6% 등속 확대는 눈에 거의 안 띔 — 릴스 9개 넘김률 52~94% → 확대 폭 15%·초반 가속)
 - 릴스 표지 이미지는 cover.jpg(1080×1920)로 함께 저장
 """
 import subprocess, sys, tempfile
@@ -17,7 +18,7 @@ SCALE = 0.9
 TOP = 250          # 위 여백(상단 UI 피함)
 FADE = 0.4
 COVER = 2.5       # 표지 노출 초
-ZOOM = 0.06       # 표지 확대 비율
+ZOOM = 0.15       # 표지 확대 비율 (ease-out)
 FPS = 30
 
 
@@ -50,7 +51,7 @@ def main(folder, per=3.0):
     n = len(frames)
     args += ["-f", "lavfi", "-t", f"{sum(durs) + FADE:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
     nz = int((COVER + FADE) * FPS)
-    chain = [f"[0:v]scale={W*2}:{H*2},zoompan=z='1+{ZOOM}*on/{nz}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+    chain = [f"[0:v]scale={W*2}:{H*2},zoompan=z='1+{ZOOM}*(1-pow(1-min(on/{nz}\\,1)\\,3))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
              f":d=1:s={W}x{H}:fps={FPS},setsar=1[z0]"]
     for i in range(1, n):
         chain.append(f"[{i}:v]fps={FPS},setsar=1[s{i}]")
