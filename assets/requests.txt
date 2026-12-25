@@ -11,3 +11,4 @@ casa_dust_webb.jpg|https://assets.science.nasa.gov/content/dam/science/missions/
 roman_galactic_center.jpg|https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg
 imap_ribbon_concept.jpg|https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_Ribbon_Still.jpg
 carina_wr25_webb.jpg|https://cdn.esawebb.org/archives/images/large/potm2611a.jpg
+ngc602_webb.jpg|https://cdn.esawebb.org/archives/images/publicationjpg/weic2425a.jpg
