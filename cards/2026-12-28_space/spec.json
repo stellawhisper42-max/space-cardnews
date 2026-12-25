@@ -1,0 +1,120 @@
+{
+ "series": "우주",
+ "seed": 81,
+ "format": "reel",
+ "slides": [
+  {
+   "role": "cover",
+   "kicker": "웹 망원경 발사 5주년",
+   "title1": "다른 은하에 있는데,",
+   "title2": "'실패한 별'이 찍혔다",
+   "accent_word": "'실패한 별'",
+   "layout": "bottom",
+   "photo": "assets/img/ngc602_webb.jpg",
+   "photo_crop": [
+    0.4,
+    0.5,
+    0.85
+   ],
+   "credit": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb)"
+  },
+  {
+   "role": "body",
+   "tag": "01",
+   "label": "여기를 보세요",
+   "title": "가운데 별 무리, NGC 602",
+   "accent_word": "NGC 602",
+   "desc": "구멍 난 가스 구름 한가운데 어린 별들이 모여 있어요",
+   "photo": "assets/img/ngc602_webb.jpg",
+   "photo_crop": [
+    0.38,
+    0.47,
+    0.36
+   ],
+   "credit": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb)"
+  },
+  {
+   "role": "body",
+   "tag": "02",
+   "label": "어디?",
+   "title": "우리 은하 밖이다",
+   "accent_word": "은하 밖",
+   "desc": "작은 마젤란은하 변두리, 물뱀자리 방향이에요",
+   "photo": "assets/img/ngc602_webb.jpg",
+   "photo_crop": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "credit": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb)",
+   "big": "20만 광년"
+  },
+  {
+   "role": "body",
+   "tag": "03",
+   "label": "무엇이 특별해?",
+   "title": "무거운 원소가 아주 적다",
+   "accent_word": "아주 적다",
+   "desc": "수소·헬륨 말고 다른 원소가 매우 적은 곳이에요",
+   "photo": "assets/img/ngc602_webb.jpg",
+   "photo_crop": [
+    0.22,
+    0.6,
+    0.55
+   ],
+   "credit": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb)"
+  },
+  {
+   "role": "body",
+   "tag": "04",
+   "label": "그래서",
+   "title": "초기 우주와 닮은 곳",
+   "accent_word": "초기 우주",
+   "desc": "과학자들은 초기 우주의 별 탄생을 엿볼 곳으로 봐요",
+   "photo": "assets/img/ngc602_webb.jpg",
+   "photo_crop": [
+    0.64,
+    0.42,
+    0.6
+   ],
+   "credit": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb)"
+  },
+  {
+   "role": "body",
+   "tag": "05",
+   "label": "'실패한 별'이란?",
+   "title": "갈색왜성",
+   "accent_word": "갈색왜성",
+   "desc": "별이 되기엔 너무 가벼워 수소를 태우지 못해요",
+   "photo": "assets/img/ngc602_webb.jpg",
+   "photo_crop": [
+    0.38,
+    0.47,
+    0.22
+   ],
+   "credit": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb)",
+   "big": "목성 13~75배"
+  },
+  {
+   "role": "body",
+   "tag": "06",
+   "label": "그런데 사실은",
+   "title": "우리 은하 밖 첫 후보들",
+   "accent_word": "첫 후보",
+   "desc": "다른 은하에서 어린 갈색왜성 후보를 찾은 건 처음이에요",
+   "photo": "assets/img/ngc602_webb.jpg",
+   "photo_crop": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "credit": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb)"
+  },
+  {
+   "role": "end",
+   "question": "별이 되다 만 천체, 뭐라고 부르고 싶어?",
+   "summary": "20만 광년 밖, 별이 되다 만 아기들",
+   "cta": "다음 편 보려면 저장 📌"
+  }
+ ]
+}

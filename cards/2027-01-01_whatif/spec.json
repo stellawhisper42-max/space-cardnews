@@ -1,0 +1,15 @@
+{
+ "series": "만약에",
+ "seed": 71,
+ "format": "reel",
+ "slides": [
+  {"role":"cover","kicker":"만약 지구가 공전을 멈춘다면?","title1":"새해 첫날인데,","title2":"다음 새해가 없다","accent_word":"다음 새해가 없다","layout":"left","visual":"sun"},
+  {"role":"body","tag":"01","label":"지금 지구는","big":"초속 30km","title":"태양 둘레를 달린다","accent_word":"달린다","desc":"이 속도 덕분에 태양으로 떨어지지 않아요","visual":"earth"},
+  {"role":"body","tag":"02","label":"멈춘 순간","title":"태양 쪽으로 떨어진다","accent_word":"떨어진다","desc":"옆으로 가던 속도가 사라지면 중력만 남아요","visual":"sun"},
+  {"role":"body","tag":"03","label":"한 달 뒤","big":"약 50°C","title":"한여름보다 뜨겁다","accent_word":"뜨겁다","desc":"한 계산에 따르면 기온이 약 50°C까지 (추정)","visual":"earth"},
+  {"role":"body","tag":"04","label":"41일 뒤","title":"금성 궤도를 지난다","accent_word":"금성","desc":"태양에 가까워질수록 점점 빨라져요","visual":"planet"},
+  {"role":"body","tag":"05","label":"57일 → 약 65일","title":"수성 궤도, 그리고 태양","accent_word":"태양","desc":"계산상 약 65일 만에 태양에 닿아요","visual":"sun"},
+  {"role":"body","tag":"06","label":"그런데 사실은","title":"새해는 공전이 만든다","accent_word":"공전","desc":"1년은 지구가 태양을 한 바퀴 도는 시간이에요","visual":"earth"},
+  {"role":"end","question":"오늘도 공전 중인 지구, 새해 소원은?","summary":"공전 1바퀴 = 1년, 지금도 초속 30km","cta":"우주 좋아하는 친구 태그하기 🔭"}
+ ]
+}

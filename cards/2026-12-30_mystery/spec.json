@@ -1,0 +1,78 @@
+{
+ "series": "미스터리",
+ "seed": 61,
+ "format": "reel",
+ "slides": [
+  {
+   "role": "cover",
+   "kicker": "사건 파일 No.06",
+   "title1": "아주 오래된 별인데,",
+   "title2": "성분이 처음 보는 조합",
+   "accent_word": "처음 보는 조합",
+   "layout": "center",
+   "visual": "sun"
+  },
+  {
+   "role": "body",
+   "tag": "01",
+   "label": "사건 개요",
+   "big": "DESI 1917",
+   "title": "물고기자리의 늙은 별",
+   "accent_word": "늙은 별",
+   "desc": "지구에서 약 1만 4천 광년 떨어진 별이에요",
+   "visual": "stars"
+  },
+  {
+   "role": "body",
+   "tag": "02",
+   "label": "단서 ①",
+   "big": "100만분의 1",
+   "title": "철이 거의 없다",
+   "accent_word": "철",
+   "desc": "태양에 든 철의 100만분의 1도 안 돼요",
+   "visual": "sun"
+  },
+  {
+   "role": "body",
+   "tag": "03",
+   "label": "단서 ②",
+   "title": "탄소·질소·산소는 잔뜩",
+   "accent_word": "잔뜩",
+   "desc": "철에 비하면 지금까지 보고된 최고 수준이에요",
+   "visual": "nebula"
+  },
+  {
+   "role": "body",
+   "tag": "04",
+   "label": "단서 ③",
+   "title": "스트론튬·바륨도 많다",
+   "accent_word": "스트론튬·바륨",
+   "desc": "지금의 초신성 모형으론 설명이 안 돼요",
+   "visual": "question"
+  },
+  {
+   "role": "body",
+   "tag": "05",
+   "label": "용의자",
+   "title": "우주 최초의 별들?",
+   "accent_word": "최초의 별",
+   "desc": "첫 세대 별이 남긴 가스로 태어났다는 과학자들의 추정",
+   "visual": "galaxy"
+  },
+  {
+   "role": "body",
+   "tag": "06",
+   "label": "그런데 사실은",
+   "title": "언제 태어났는지 모른다",
+   "accent_word": "모른다",
+   "desc": "130억 년이 넘었을 수도 있지만 아직 확인 전이에요",
+   "visual": "blackhole"
+  },
+  {
+   "role": "end",
+   "question": "첫 별의 흔적, 어떻게 지금까지 남았을까?",
+   "summary": "철 없는 별 하나가 우주 첫 별의 단서",
+   "cta": "다음 사건 파일 보려면 저장 📌"
+  }
+ ]
+}
