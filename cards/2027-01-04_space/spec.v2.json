@@ -1,0 +1,69 @@
+{
+  "series": "우주",
+  "format": "사진 속 단서 찾기",
+  "signature": "@stellawhisper42",
+  "coverAt": 1.7,
+  "assets": {
+    "first": {"file": "assets/img/as11-40-5850.jpg", "url": "https://www.lpi.usra.edu/resources/apollo/images/print/AS11/40/5850.jpg", "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html", "credit": "NASA (AS11-40-5850)", "license": "NASA 공공 자료"},
+    "duke": {"file": "assets/img/as16-117-18841.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Charlie_Duke%27s_family_portrait_left_on_the_surface_of_the_moon.jpg", "page": "https://commons.wikimedia.org/wiki/File:Charlie_Duke%27s_family_portrait_left_on_the_surface_of_the_moon.jpg", "credit": "NASA (AS16-117-18841)", "license": "공용(NASA)"},
+    "field": {"file": "assets/img/as14-66-9337.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/AS14-66-9337_-_Apollo_14_-_Apollo_14_Mission_image_-_This_view_shows_the_javelin_and_golf_ball_used_by_astronaut_Alan_B._Shepard_Jr.%2C_commander%2C_during_the_mission%27s_second_extravehicular_activity_%28EVA-2%29_on_Febr%28...%29_-_NARA_-_16697764.jpg", "page": "https://catalog.archives.gov/id/16697764", "credit": "NASA (AS14-66-9337)", "license": "공용(NASA)"}
+  },
+  "scenes": [
+    {
+      "role": "cover", "dur": 2.8,
+      "cam": {"zoom": [1.0, 1.07], "at": [330, 1240], "ease": "out"},
+      "layers": [
+        {"type": "fill", "color": "#0c1a1b"},
+        {"type": "photo", "asset": "first", "focus": [0, 0], "h": 1.36, "at": [-10, 236], "clamp": false, "filter": "brightness(1.12) contrast(1.05)", "mask": "linear-gradient(to bottom,transparent 236px,#000 470px,#000 1500px,transparent 1650px)"},
+        {"type": "grad", "css": "linear-gradient(to bottom,rgba(8,20,21,.55) 280px,rgba(8,20,21,.5) 620px,rgba(8,20,21,0) 860px)"},
+        {"type": "svg", "code": "<path data-draw='.15,.6' d='M350 1090C210 1080 150 1190 170 1290C190 1410 330 1440 430 1380C540 1310 540 1170 450 1110C400 1080 330 1076 270 1112' fill='none' stroke='#ffd83a' stroke-width='18' stroke-linecap='round'/>"}
+      ],
+      "text": {"instant": true, "top": 300, "right": 40, "chip": "사람이 달에 서서 처음 찍은 사진", "lines": ["이 하얀 봉지,", "뭘까?"], "hl": "뭘까?", "size": 150},
+      "credit": "1969년 아폴로 11호, 닐 암스트롱 촬영 · NASA (AS11-40-5850)"
+    },
+    {
+      "dur": 2.5,
+      "layers": [
+        {"type": "photo", "asset": "first", "focus": [0.236, 0.735], "h": [0.62, 0.4], "at": [540, 800], "filter": "brightness(1.1)", "ease": "expo", "time": 1.4}
+      ],
+      "text": {"bottom": 1440, "style": "label", "labelColor": "#ffd83a", "color": "#111", "lines": ["정답:", "쓰레기봉투"], "size": 158, "rot": -3, "at": 0.35},
+      "credit": "빈 음식 봉지 등 필요 없는 짐을 담음(NASA 기록) · NASA (AS11-40-5850)"
+    },
+    {
+      "dur": 3.6, "in": "up", "foot": "plain", "footColor": "#33424d",
+      "layers": [
+        {"type": "fill", "color": "#bcd0dd"},
+        {"type": "svg", "y": 34, "code": "<g font-weight='700'><g data-show='.35'><circle cx='122' cy='690' r='50' fill='#fff'/><path d='M92 690Q122 650 152 690Q146 718 122 720Q98 718 92 690Z' fill='#e8a01e'/><text x='196' y='656' font-size='34' fill='#33424d'>올드린</text><rect x='192' y='676' width='520' height='116' rx='34' fill='#fff'/><text x='232' y='752' font-size='54' fill='#111'>이 봉지 받을래요?</text></g><g data-show='.95'><rect x='560' y='824' width='448' height='116' rx='34' fill='#ffd83a'/><text x='600' y='900' font-size='54' fill='#111'>네. 받았어요.</text><text x='540' y='930' font-size='30' fill='#33424d' text-anchor='end'>암스트롱</text></g><g data-show='1.55'><rect x='250' y='976' width='580' height='76' rx='38' fill='#33424d' opacity='.92'/><text x='540' y='1028' font-size='38' text-anchor='middle' fill='#fff'>봉지를 달 땅에 떨어뜨렸습니다</text></g><g data-show='2.0'><text x='540' y='1126' font-size='38' text-anchor='middle' fill='#33424d'>첫발은 약 5분 30초 뒤</text></g><g data-show='2.3'><rect x='268' y='1158' width='740' height='196' rx='34' fill='#ffd83a'/><text x='308' y='1238' font-size='50' fill='#111'>한 사람에게는 작은 걸음,</text><text x='308' y='1312' font-size='50' fill='#111'>인류에게는 큰 도약입니다.</text></g></g>"}
+      ],
+      "text": {"top": 300, "plain": true, "color": "#111820", "lines": ["첫발보다", "쓰레기가 먼저"], "hl": "쓰레기", "hlColor": "#c8261a", "size": 134},
+      "credit": "NASA 아폴로 11호 교신 기록(109:18:51~109:24:23)을 우리말로 옮김"
+    },
+    {
+      "dur": 3.0, "in": "slide", "foot": "plain", "footColor": "#401006",
+      "layers": [
+        {"type": "fill", "color": "#ff6f4d"},
+        {"type": "icons", "n": 96, "cols": 12, "box": [60, 700, 960, 740], "start": 0.15, "over": 1.5, "tilt": 22, "code": "<path d='M30 30Q50 40 70 30Q96 60 84 88Q50 104 16 88Q4 60 30 30Z' fill='#fffaf0'/><path d='M30 30Q22 12 36 14Q50 4 64 14Q78 12 70 30Q50 40 30 30Z' fill='#f1dfc6'/><path d='M30 31Q50 42 70 31' stroke='#a5371c' stroke-width='6' fill='none' stroke-linecap='round'/><path d='M32 56Q28 72 36 82' stroke='#e6d2b5' stroke-width='6' fill='none' stroke-linecap='round'/>"}
+      ],
+      "text": {"top": 300, "plain": true, "color": "#1c0701", "big": {"value": 96, "from": 1, "suffix": "개", "time": 1.6, "size": 260, "color": "#fff"}, "lines": ["달에 남은 배설물 봉지"], "hl": "배설물", "hlColor": "#fff", "size": 96},
+      "credit": "아폴로 여섯 번의 착륙, 소변·대변·구토 포함 · Royal Museums Greenwich"
+    },
+    {
+      "dur": 2.8,
+      "layers": [
+        {"type": "photo", "asset": "duke", "focus": [0.483, 0.612], "h": [0.8, 0.5], "at": [540, 1010], "ease": "inout", "filter": "brightness(1.12)"},
+        {"type": "grad", "css": "linear-gradient(to bottom,rgba(0,0,0,.6) 0,rgba(0,0,0,.35) 560px,rgba(0,0,0,0) 760px)"}
+      ],
+      "text": {"top": 300, "align": "right", "lines": ["가족사진도", "두고 왔다"], "hl": "가족사진", "size": 132},
+      "credit": "1972년 아폴로 16호, 찰스 듀크가 남긴 사진 · NASA (AS16-117-18841)"
+    },
+    {
+      "role": "end", "dur": 2.6, "in": "up",
+      "layers": [
+        {"type": "photo", "asset": "field", "focus": [0.36, 0.52], "h": [1.0, 0.94], "at": [540, 1000]},
+        {"type": "svg", "code": "<g transform='translate(540 1180)'><g data-bob='.6,10,2'><g data-show='.35'><rect x='-150' y='-150' width='300' height='300' rx='30' fill='rgba(0,0,0,.35)' stroke='#ffd83a' stroke-width='12' stroke-dasharray='34 24'/><text y='76' font-size='220' font-weight='900' text-anchor='middle' fill='#ffd83a'>?</text></g></g></g>"}
+      ],
+      "text": {"top": 300, "align": "center", "lines": ["너라면 달에", "뭘 두고 올래?"], "hl": "뭘 두고 올래?", "size": 136, "cta": "댓글로 남기기", "ctaAt": 0.5},
+      "credit": "아폴로 14호가 떠나며 창밖으로 찍은 달 · NASA (AS14-66-9337)"
+    }
+  ]
+}

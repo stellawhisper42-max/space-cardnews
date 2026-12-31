@@ -12,3 +12,10 @@ roman_galactic_center.jpg|https://assets.science.nasa.gov/content/dam/science/mi
 imap_ribbon_concept.jpg|https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_Ribbon_Still.jpg
 carina_wr25_webb.jpg|https://cdn.esawebb.org/archives/images/large/potm2611a.jpg
 ngc602_webb.jpg|https://cdn.esawebb.org/archives/images/publicationjpg/weic2425a.jpg
+as11-40-5850.jpg|https://www.lpi.usra.edu/resources/apollo/images/print/AS11/40/5850.jpg
+as16-117-18841.jpg|https://upload.wikimedia.org/wikipedia/commons/9/9e/Charlie_Duke%27s_family_portrait_left_on_the_surface_of_the_moon.jpg
+as14-66-9337.jpg|https://upload.wikimedia.org/wikipedia/commons/9/91/AS14-66-9337_-_Apollo_14_-_Apollo_14_Mission_image_-_This_view_shows_the_javelin_and_golf_ball_used_by_astronaut_Alan_B._Shepard_Jr.%2C_commander%2C_during_the_mission%27s_second_extravehicular_activity_%28EVA-2%29_on_Febr%28...%29_-_NARA_-_16697764.jpg
+ligeia_PIA20021.jpg|https://images-assets.nasa.gov/image/PIA20021/PIA20021~orig.jpg
+titan_magic_PIA18430.jpg|https://images-assets.nasa.gov/image/PIA18430/PIA18430~orig.jpg
+dragonfly_aerial.jpg|https://upload.wikimedia.org/wikipedia/commons/8/83/Df-aerial.jpg
+huygens_PIA07232.jpg|https://images-assets.nasa.gov/image/PIA07232/PIA07232~orig.jpg

@@ -1,0 +1,72 @@
+{
+  "series": "만약에",
+  "format": "사람이 주인공",
+  "signature": "@stellawhisper42",
+  "coverAt": 1.7,
+  "assets": {
+    "art": {"file": "assets/img/dragonfly_aerial.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Df-aerial.jpg", "page": "https://commons.wikimedia.org/wiki/File:Df-aerial.jpg", "credit": "NASA/Johns Hopkins APL/Steve Gribben", "license": "공용(NASA)"},
+    "huygens": {"file": "assets/img/huygens_PIA07232.jpg", "url": "https://images-assets.nasa.gov/image/PIA07232/PIA07232~orig.jpg", "page": "https://images.nasa.gov/details/PIA07232", "credit": "NASA/JPL/ESA/University of Arizona", "license": "NASA 공공 자료"}
+  },
+  "scenes": [
+    {
+      "role": "cover", "dur": 2.8,
+      "layers": [
+        {"type": "grad", "css": "linear-gradient(to bottom,#8f4a17 0,#c9803a 34%,#e9c79a 56%,#e9c79a 100%)"},
+        {"type": "photo", "asset": "art", "focus": [0.35, 0.44], "h": 0.5, "at": [540, 1060], "clamp": false, "filter": "saturate(1.25)", "mask": "linear-gradient(to bottom,transparent 700px,#000 940px)"},
+        {"type": "svg", "opacity": 0.42, "blend": "multiply", "x": [-60, 60], "code": "<g transform='translate(800 1150) scale(.5 .12)' fill='#2b1204'><g data-flap='.9,.38'><path d='M0 -40C-150 -150-340 -170-500 -80Q-420 -20-390 70Q-310 10-260 120Q-190 60-130 170L130 170Q190 60 260 120Q310 10 390 70Q420 -20 500 -80C340 -170 150 -150 0 -40Z'/></g><ellipse cx='0' cy='130' rx='52' ry='230'/></g>"},
+        {"type": "svg", "x": [-50, 20], "y": [90, -10], "scale": [0.9, 1.03], "o": [540, 640], "code": "<defs><linearGradient id='wg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#0a5563'/><stop offset='1' stop-color='#19a3ad'/></linearGradient><linearGradient id='sg' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#b9b4aa'/><stop offset='.45' stop-color='#fffdf6'/><stop offset='1' stop-color='#cfc8ba'/></linearGradient></defs><g transform='translate(560 570) rotate(16) scale(1.06)'><g transform='translate(-58 -46)'><g data-flap='.9,.3'><path d='M26 10C-90 -126-300 -170-500 -66Q-416 0-388 92Q-306 30-254 150Q-180 88-116 214Q-56 160 30 196Z' fill='url(#wg)'/><path d='M0 6L-388 92M4 20L-254 150M10 36L-116 214' stroke='#063a45' stroke-width='7' fill='none' opacity='.7'/><path d='M30 14C-96 -100-300 -160-486 -68' stroke='#d9d3c5' stroke-width='46' fill='none' stroke-linecap='round'/><path d='M30 6C-96 -108-300 -168-486 -76' stroke='#fffdf6' stroke-width='28' fill='none' stroke-linecap='round'/><circle cx='-490' cy='-68' r='27' fill='#3c4247'/></g></g><g transform='translate(58 -46) scale(-1 1)'><g data-flap='.9,.3'><path d='M26 10C-90 -126-300 -170-500 -66Q-416 0-388 92Q-306 30-254 150Q-180 88-116 214Q-56 160 30 196Z' fill='url(#wg)'/><path d='M0 6L-388 92M4 20L-254 150M10 36L-116 214' stroke='#063a45' stroke-width='7' fill='none' opacity='.7'/><path d='M30 14C-96 -100-300 -160-486 -68' stroke='#d9d3c5' stroke-width='46' fill='none' stroke-linecap='round'/><path d='M30 6C-96 -108-300 -168-486 -76' stroke='#fffdf6' stroke-width='28' fill='none' stroke-linecap='round'/><circle cx='-490' cy='-68' r='27' fill='#3c4247'/></g></g><path d='M-58 120Q-74 230-50 340Q-30 356-12 340Q-6 230 0 150Q6 230 12 340Q30 356 50 340Q74 230 58 120Z' fill='url(#sg)'/><path d='M-62 236q30 12 58 0M62 236q-30 12-58 0' stroke='#d8402a' stroke-width='14' fill='none'/><path d='M-54 326h44l2 58q-26 20-52 0zM54 326h-44l-2 58q26 20 52 0z' fill='#3c4247'/><path d='M-92 -44Q-60 -92 0 -92Q60 -92 92 -44Q84 60 62 142Q0 172-62 142Q-84 60-92 -44Z' fill='url(#sg)'/><path d='M-62 -66Q-30 40-40 146M62 -66Q30 40 40 146' stroke='#3c4247' stroke-width='12' fill='none' opacity='.8'/><rect x='-36' y='-4' width='72' height='62' rx='10' fill='#d8402a'/><path d='M-18 16h36M-18 34h22' stroke='#fff' stroke-width='7' stroke-linecap='round'/><circle cx='0' cy='-136' r='68' fill='url(#sg)'/><path d='M-48 -142Q0 -200 48 -142Q42 -98 0 -96Q-42 -98-48 -142Z' fill='#e8a01e'/><path d='M-28 -148Q-6 -174 22 -162' stroke='#fff6d6' stroke-width='9' fill='none' stroke-linecap='round'/></g>"},
+        {"type": "grad", "css": "linear-gradient(to bottom,rgba(30,10,0,0) 1000px,rgba(30,10,0,.72) 1300px,rgba(20,6,0,.86) 1920px)"}
+      ],
+      "text": {"instant": true, "bottom": 1430, "chip": "만약에 타이탄에 간다면", "lines": ["여기선 사람이", "하늘을 난다"], "hl": "하늘을 난다", "size": 146},
+      "credit": "상상 합성(사람은 그림) · 배경: NASA/Johns Hopkins APL/Steve Gribben 상상도"
+    },
+    {
+      "dur": 2.7, "in": "up", "foot": "plain", "footColor": "#3b2a00",
+      "layers": [
+        {"type": "fill", "color": "#f5bd2f"},
+        {"type": "svg", "code": "<circle cx='540' cy='1000' r='560' fill='#ffd257'/><g data-slide='0,500,0,.6'><rect x='196' y='676' width='716' height='706' rx='92' fill='#b98508' opacity='.55'/><rect x='182' y='650' width='716' height='706' rx='92' fill='#fffdf7'/><rect x='214' y='682' width='652' height='642' rx='68' fill='#efeae0'/><rect x='320' y='712' width='440' height='168' rx='34' fill='#17211b'/><text x='652' y='838' text-anchor='end' font-size='128' font-weight='900' fill='#7dffb0' letter-spacing='-4' data-num='60,8.3,1,.55,1.2'>60</text><text x='664' y='838' font-size='40' font-weight='800' fill='#7dffb0'>kg</text><g transform='translate(420 1100)'><path d='M-78 -120Q-20 -170 48 -128Q78 -40 58 30Q66 120 40 168Q-14 196-66 168Q-92 110-76 30Q-98 -40-78 -120Z' fill='#4a5157'/><path d='M-58 -70h100M-62 -26h108M-62 20h104M-58 66h96M-60 112h96' stroke='#6d757c' stroke-width='14' stroke-linecap='round'/></g><g transform='translate(660 1100) scale(-1 1)'><path d='M-78 -120Q-20 -170 48 -128Q78 -40 58 30Q66 120 40 168Q-14 196-66 168Q-92 110-76 30Q-98 -40-78 -120Z' fill='#4a5157'/><path d='M-58 -70h100M-62 -26h108M-62 20h104M-58 66h96M-60 112h96' stroke='#6d757c' stroke-width='14' stroke-linecap='round'/></g></g>"}
+      ],
+      "text": {"top": 300, "plain": true, "color": "#17130a", "lines": ["몸무게 60kg이", "8.3kg으로 준다"], "hl": "8.3kg", "hlColor": "#c8261a", "size": 122},
+      "texts": [{"top": 1392, "plain": true, "color": "#17130a", "align": "center", "desc": "중력은 지구의 7분의 1, 공기는 4배 빽빽해요", "descAt": 0.9, "descSize": 45}],
+      "credit": "60kg × 1.35 ÷ 9.8 = 8.3 (저울 눈금 기준)"
+    },
+    {
+      "dur": 3.0, "in": "slide",
+      "layers": [
+        {"type": "grad", "css": "linear-gradient(to right,#22344d 0,#3b5474 540px,#c2722c 540px,#8c4614 1080px)"},
+        {"type": "rain", "box": [0, 0, 536, 1920], "v": 1710, "n": 46, "len": 74, "size": 8, "color": "#cfe6ff", "seed": 4, "mask": "linear-gradient(to bottom,transparent 480px,#000 640px)"},
+        {"type": "rain", "box": [544, 0, 536, 1920], "v": 304, "n": 30, "len": 46, "size": 34, "round": true, "color": "#ffe2b4", "seed": 8, "mask": "linear-gradient(to bottom,transparent 480px,#000 640px)"},
+        {"type": "svg", "code": "<rect x='535' width='10' height='1920' fill='#fff'/><g fill='#fff' font-weight='800'><text x='270' y='366' font-size='50' text-anchor='middle'>지구</text><text x='270' y='462' font-size='92' text-anchor='middle' font-weight='900' letter-spacing='-4'>초속 9m</text><text x='810' y='366' font-size='50' text-anchor='middle'>타이탄</text><text x='810' y='462' font-size='92' text-anchor='middle' font-weight='900' letter-spacing='-4'>초속 1.6m</text></g><g transform='translate(270 1210)'><g data-bob='1.3,7,3'><path d='M-190 0Q-180 -170 0 -178Q180 -170 190 0Q142 -40 95 0Q48 -40 0 0Q-48 -40-95 0Q-142 -40-190 0Z' fill='#e23b2e'/><path d='M0 -196V150Q0 190 34 186' stroke='#10161f' stroke-width='12' fill='none' stroke-linecap='round'/></g><circle cx='-44' cy='72' r='40' fill='#10161f'/><path d='M-104 760Q-98 122-44 122Q10 122 16 760Z' fill='#10161f'/><path d='M-30 156L4 108' stroke='#10161f' stroke-width='26' stroke-linecap='round'/></g><g transform='translate(810 1210)'><g data-bob='.5,14,0'><circle cx='0' cy='44' r='58' fill='#fffaf0'/><path d='M-40 40Q0 -10 40 40Q32 74 0 76Q-32 74-40 40Z' fill='#e8a01e'/><path d='M-84 760Q-76 104 0 104Q76 104 84 760Z' fill='#fffaf0'/><path d='M-52 140L-168 34M52 140L168 34' stroke='#fffaf0' stroke-width='40' stroke-linecap='round'/></g></g>"}
+      ],
+      "text": {"top": 640, "align": "center", "style": "label", "lines": ["빗방울이", "눈송이처럼 내린다"], "hl": "눈송이", "size": 104, "at": 0.35},
+      "credit": "물 대신 액체 메탄이 내려요 · 물방울 크기는 과장 · R. Lorenz (1993)"
+    },
+    {
+      "dur": 2.8, "in": "down",
+      "layers": [
+        {"type": "grad", "css": "radial-gradient(circle at 50% 40%,#5a3a22 0,#24150b 70%,#120a05 100%)"},
+        {"type": "panel", "asset": "huygens", "src": [0.2145, 0.13, 0.786, 0.708], "box": [240, 320, 600, 770], "frame": "polaroid", "rot": [-6, -3.5], "show": 0.05, "from": [0, -500], "caption": "2005. 1. 14. 타이탄", "filter": "contrast(1.18) saturate(1.1)"},
+        {"type": "svg", "code": "<g fill='none' stroke='#fff' stroke-width='9' stroke-linecap='round'><path data-draw='.9,.5' d='M930 640Q940 790 690 838'/><path data-draw='1.3,.2' d='M738 800L686 838L744 868'/></g><g data-show='.8'><rect x='760' y='520' width='286' height='118' rx='20' fill='#fff'/><text x='903' y='570' font-size='40' font-weight='900' text-anchor='middle' fill='#111'>돌이 아니라</text><text x='903' y='618' font-size='40' font-weight='900' text-anchor='middle' fill='#c8261a'>얼음(추정)</text></g>"}
+      ],
+      "text": {"bottom": 1452, "lines": ["이건 진짜 사진"], "hl": "진짜", "size": 124, "at": 0.3},
+      "credit": "하위헌스 탐사선이 내려앉아 찍음 · NASA/JPL/ESA/University of Arizona"
+    },
+    {
+      "dur": 2.8, "in": "slide", "foot": "plain", "footColor": "#dff5f4",
+      "layers": [
+        {"type": "fill", "color": "#0f7f86"},
+        {"type": "svg", "code": "<g transform='rotate(-2 540 900)'><rect x='96' y='330' width='888' height='1080' rx='30' fill='#0a5a60'/><rect x='80' y='306' width='888' height='1080' rx='30' fill='#fbf7ec'/><rect x='374' y='262' width='300' height='92' rx='22' fill='#2b2620'/><circle cx='524' cy='284' r='20' fill='#0f7f86'/><text x='136' y='466' font-size='72' font-weight='900' letter-spacing='-3' fill='#111'>타이탄 비행 준비물</text><path d='M136 508H912' stroke='#111' stroke-width='6'/><g fill='#111' font-weight='900' letter-spacing='-3' font-size='92'><text x='306' y='668'>날개</text><text x='306' y='918'>산소</text><text x='306' y='1168'>방한복</text></g><g fill='#5b5348' font-weight='600' font-size='42'><text x='306' y='730'>초속 6m로 달리면 뜬다는 계산</text><text x='306' y='980'>공기의 약 95%가 질소예요</text><text x='306' y='1230'>영하 179°C, 맨살은 안 돼요</text></g><g fill='none' stroke='#111' stroke-width='8'><rect x='136' y='584' width='118' height='118' rx='14'/><rect x='136' y='834' width='118' height='118' rx='14'/><rect x='136' y='1084' width='118' height='118' rx='14'/></g><g fill='none' stroke='#d8301f' stroke-width='24' stroke-linecap='round' stroke-linejoin='round'><path data-draw='.45,.3' d='M156 640L190 684L268 560'/><path data-draw='.95,.3' d='M156 890L190 934L268 810'/><path data-draw='1.45,.3' d='M156 1140L190 1184L268 1060'/></g><g data-show='1.85'><rect x='136' y='1276' width='776' height='82' rx='16' fill='#d8301f'/><text x='524' y='1334' font-size='48' font-weight='900' text-anchor='middle' fill='#fff'>하나라도 빼먹으면 못 돌아와요</text></g></g>"}
+      ],
+      "credit": "기온·대기: NASA Titan Facts · 날개: 레스터대 학생 논문의 계산"
+    },
+    {
+      "role": "end", "dur": 2.9,
+      "layers": [
+        {"type": "photo", "asset": "art", "focus": [0.5, 0.42], "h": [1.0, 0.86], "ease": "inout"},
+        {"type": "grad", "css": "linear-gradient(to bottom,rgba(30,10,0,0) 700px,rgba(30,10,0,.7) 1060px,rgba(20,6,0,.88) 1920px)"}
+      ],
+      "text": {"bottom": 1452, "lines": ["2028년엔 진짜", "드론이 출발한다"], "hl": "드론", "size": 128, "desc": "NASA 드래곤플라이, 2034년 말 도착 예정", "descSize": 44, "cta": "같이 날 친구에게 보내기", "ctaAt": 0.6},
+      "credit": "상상도: NASA/Johns Hopkins APL/Steve Gribben · 발사는 2028년 7월 이후"
+    }
+  ]
+}
