@@ -85,7 +85,9 @@ def main(mode, spec_path):
                 wav.write_bytes(base64.b64decode(pg.evaluate("audioWav()")))
                 cmd = ["ffmpeg", "-y", "-loglevel", "error",
                        "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-", "-i", str(wav),
-                       "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS),
+                       "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", str(FPS),
+                       "-vf", "scale=in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=limited,format=yuv420p",
+                       "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
                        "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out / "reel.mp4")]
                 ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
                 n = int(round(total * FPS))
@@ -96,6 +98,17 @@ def main(mode, spec_path):
                 if ff.wait():
                     sys.exit("ffmpeg 실패")
             print(f"reel.mp4 {total:.1f}초, {n}프레임")
+            # 색 검사: 영상 속 표지와 cover.jpg의 평균 색이 다르면(색 규격 오류) 멈춘다
+            with tempfile.TemporaryDirectory() as td:
+                fr = Path(td) / "f.png"
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{times[0]:.3f}", "-i", str(out / "reel.mp4"),
+                                "-frames:v", "1", "-vf", "scale=in_color_matrix=bt709:out_range=full,format=rgb24", str(fr)], check=True)
+                mean = lambda im: im.convert("RGB").resize((1, 1), Image.BOX).getpixel((0, 0))
+                a, c = mean(Image.open(fr)), mean(Image.open(out / "cover.jpg"))
+            gap = max(abs(x - y) for x, y in zip(a, c))
+            print(f"색 검사: 영상 {a} / 표지 {c} / 차이 {gap}")
+            if gap > 5:
+                sys.exit("영상 색이 카드와 다름")
         b.close()
     print(f"카드 {len(cards)}장 → {out}")
 
